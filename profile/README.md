@@ -1,4 +1,6 @@
-UUG provides a single control layer to deploy, monitor, and scale vision AI across multi-vendor camera fleets. Compatible with 100+ brands, it seamlessly unites legacy hardware across edge, hybrid, and cloud environments. Users can easily automate streams using a drag-and-drop workflow editor with built-in AI or custom microservices. Keep total data ownership while boosting operational efficiency.
+# UUG
+
+We provide a single control layer to deploy, monitor, and scale vision AI across multi-vendor camera fleets. Compatible with 100+ brands, it seamlessly unites legacy hardware across edge, hybrid, and cloud environments. Users can easily automate streams using a drag-and-drop workflow editor with built-in AI or custom microservices. Keep total data ownership while boosting operational efficiency.
 
 <p align="center">
   <a href="https://learn.uug.ai/" title="Explore the platform on learn.uug.ai">
